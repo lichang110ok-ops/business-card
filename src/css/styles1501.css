@@ -1,0 +1,12 @@
+.pricing{
+    display: flex;
+    background: rgb(157, 157, 221);
+    border: 1px solid black;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.item{
+    margin-left: 20px;
+    
+}
